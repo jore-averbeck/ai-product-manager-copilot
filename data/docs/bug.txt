@@ -1,0 +1,2 @@
+Application crashes when clicking the dashboard button.
+Stacktrace shows NullPointerException.

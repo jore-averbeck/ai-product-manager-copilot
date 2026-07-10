@@ -1,0 +1,3 @@
+Product Requirements:
+Users should be able to create teams and invite members.
+Goal: increase retention.
